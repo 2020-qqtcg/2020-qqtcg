@@ -16,10 +16,7 @@
 <!--START_SECTION:waka-->
 
 ```txt
-Other      23 mins               ██████████░░░░░░░░░░░░░░░   39.54 %
-Markdown   20 mins               ████████▓░░░░░░░░░░░░░░░░   34.74 %
-TeX        15 mins               ██████▒░░░░░░░░░░░░░░░░░░   25.12 %
-HTML       0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.60 %
+No activity tracked
 ```
 
 <!--END_SECTION:waka-->
