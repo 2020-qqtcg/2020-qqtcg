@@ -16,8 +16,9 @@
 <!--START_SECTION:waka-->
 
 ```txt
-Other        1 hr 15 mins          ██████████████████████▒░░   88.81 %
-SSH Config   9 mins                ██▓░░░░░░░░░░░░░░░░░░░░░░   11.19 %
+Other        2 hrs 26 mins         ████████████████▒░░░░░░░░   65.33 %
+JavaScript   47 mins               █████▒░░░░░░░░░░░░░░░░░░░   21.34 %
+Markdown     29 mins               ███▒░░░░░░░░░░░░░░░░░░░░░   13.33 %
 ```
 
 <!--END_SECTION:waka-->
