@@ -16,9 +16,7 @@
 <!--START_SECTION:waka-->
 
 ```txt
-Other        1 hr 55 mins          ███████████████░░░░░░░░░░   59.67 %
-JavaScript   47 mins               ██████▒░░░░░░░░░░░░░░░░░░   24.83 %
-Markdown     29 mins               ████░░░░░░░░░░░░░░░░░░░░░   15.50 %
+Other   1 hr 7 mins           █████████████████████████   100.00 %
 ```
 
 <!--END_SECTION:waka-->
