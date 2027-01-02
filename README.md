@@ -16,8 +16,8 @@
 <!--START_SECTION:waka-->
 
 ```txt
-Other        1 hr 5 mins           ██████████████████████░░░   87.37 %
-SSH Config   9 mins                ███░░░░░░░░░░░░░░░░░░░░░░   12.63 %
+Other        25 mins               ██████████████████▒░░░░░░   73.16 %
+SSH Config   9 mins                ██████▓░░░░░░░░░░░░░░░░░░   26.84 %
 ```
 
 <!--END_SECTION:waka-->
